@@ -8,8 +8,8 @@ Open the **[latest release](https://github.com/Framique/FrameFlow-Downloads/rele
 
 | File | Computer |
 |---|---|
-| `FrameFlow-0.6.10.dmg` | Mac with an Apple chip (M1 or newer) |
-| `FrameFlow-0.6.10.exe` | Windows PC |
+| `FrameFlow-0.6.11.dmg` | Mac with an Apple chip (M1 or newer) |
+| `FrameFlow-0.6.11.exe` | Windows PC |
 
 **Mac:** open the `.dmg` and drag **FrameFlow** into **Applications**. The first time, macOS warns you: open **System Settings → Privacy & Security** and click **Open Anyway**.
 **Windows:** run the setup file.
