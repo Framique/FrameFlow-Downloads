@@ -8,9 +8,9 @@ Open the **[latest release](https://github.com/Framique/FrameFlow-Downloads/rele
 
 | File | Computer |
 |---|---|
-| `FrameFlow-Mac-AppleSilicon.dmg` | Mac with an M1, M2, M3 or M4 chip |
-| `FrameFlow-Mac-Intel.dmg` | Older Mac with an Intel chip |
-| `FrameFlow-Windows-Setup.exe` | Windows PC |
+| `FrameFlow.dmg` | Mac with an M1, M2, M3 or M4 chip |
+| `FrameFlow-Intel.dmg` | Older Mac with an Intel chip |
+| `FrameFlow.exe` | Windows PC |
 
 **Mac:** open the `.dmg` and drag **FrameFlow** into **Applications**. The first time, right-click FrameFlow and choose **Open**.
 **Windows:** run the setup file.
