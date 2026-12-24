@@ -12,7 +12,7 @@ Open the **[latest release](https://github.com/Framique/FrameFlow-Downloads/rele
 | `FrameFlow-Intel.dmg` | Older Mac with an Intel chip |
 | `FrameFlow.exe` | Windows PC |
 
-**Mac:** open the `.dmg` and drag **FrameFlow** into **Applications**. The first time, right-click FrameFlow and choose **Open**.
+**Mac:** open the `.dmg` and drag **FrameFlow** into **Applications**. The first time, macOS warns you: open **System Settings → Privacy & Security** and click **Open Anyway**.
 **Windows:** run the setup file.
 
 ## Updates
