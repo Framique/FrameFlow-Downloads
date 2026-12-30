@@ -1,13 +1,13 @@
 {
-  "version": "0.6.19",
+  "version": "0.6.20",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/Framique/FrameFlow-Downloads/releases/download/updates-v0.6.19/FrameFlow-Mac-AppleSilicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbnNScEg0RWtEUW42aHAzdklnV0J5djk5VkJmbTloRUtkWXNjNStvdzIyeFVMaStwSWJLVjJuSTkwYk10bzY1azcrOGplN1BGWVM1dkhzc3JSbU5KcExhQkd5ckRkQVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg3MTM2CWZpbGU6RnJhbWVGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjYuMTkKOTh1WDVjZlliTWRNcDZuYWhrb2tSQ2drdzd6bHdaV25FMnFFcGFrdmsvQXJqSjI0bWxkaENwYjhFVlYvc3NjL05jYitaZVEwN3B5RVpveGR1NTlBQXc9PQo="
+      "url": "https://github.com/Framique/FrameFlow-Downloads/releases/download/updates-v0.6.20/FrameFlow-Mac-AppleSilicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbnNScEg0RWtEUXJJVk53eis3ZHlOZXU0ejRqbk85OGRwU25mME9NdGNKd2JwYWRTdEs3aitpQ0laR1BMTlRhRXE1YUFHQlZzS2NURVkyenhzcFQxdUpEd0FiOUtNZ0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMyNjkzCWZpbGU6RnJhbWVGbG93LU1hYy1BcHBsZVNpbGljb24uYXBwLnRhci5negl2ZXJzaW9uOjAuNi4yMApwODJoTEtLZitJQkFOd0wybEJJV0dTckd6ZVhzSm1weVFGYTdNdStuSzIvRHFNNGxSb1hyWHdadHZrcEVaUFpZQ1I3YWdmWEVjU1NMZnR6dit3U2JDQT09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/Framique/FrameFlow-Downloads/releases/download/v0.6.19/FrameFlow-0.6.11.6.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbnNScEg0RWtEUXBTdC8zS2U3K2svdGhYTGcyOVJTa2pnODc5Q2pOL2xlTzFVSys2Ui9KZXZWYzIxT0pWR2lOdzRzUGJaWldvOHByQXpRbGxUMFJYc0tFY0o4aGFxdGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg3MDkzCWZpbGU6RnJhbWVGbG93XzAuNi4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjE5Cld2VzlzRjZHWVJ0OThhdlIwQ3BYamYxczdQdDJrbEdjNzdsdmhKK1lDWitLeUszanZXTGpjTzhSUWhJT1B2RGZwMU1wQWhYS1dGaGZ3enBQK3cwTkNnPT0K"
+      "url": "https://github.com/Framique/FrameFlow-Downloads/releases/download/v0.6.20/FrameFlow-0.6.11.7.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbnNScEg0RWtEUW9nRWFmUUZFeUdZcnBTZHBiU0MyYTBYdjhObysyS3lxVDhDc1B6MkpWeDY5bmV0L0syUzRwcXRmczJYSXJnYUZQdHl2Q1NocXdma1ozelgwNGtTTXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMyNTU4CWZpbGU6RnJhbWVGbG93XzAuNi4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjIwCkFGdGczQllhNGR5ZmgwNXpPRmZNb2xIdlh5VUZrZGhYaTFMdHRKdUt1UjIxaW1mM0tUS2cyUHZpOTJLY2FZdStMRXlzWnFwdU1FWTdVYWRZVHVKY0RnPT0K"
     }
   }
 }
